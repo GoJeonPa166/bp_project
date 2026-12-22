@@ -1,0 +1,64 @@
+{
+  "product": "coal_terminal",
+  "input_sha256": "41977a07771f6e8cbf1affb48b54a321ffdeaac62038474b3efe997f9a76910b",
+  "raw_shape": [
+    19432,
+    9288
+  ],
+  "image_shape": [
+    387,
+    357
+  ],
+  "range_cell_one_based": [
+    1480,
+    2548,
+    3
+  ],
+  "acquisition_line_one_based": [
+    2270,
+    3428,
+    3
+  ],
+  "range_spacing_m": 13.914926725871833,
+  "along_spacing_m": 16.854683447628442,
+  "fdc_hz": -7040.1184,
+  "aperture": 705,
+  "range_window": "Hamming",
+  "azimuth_window": "Hamming",
+  "pga": false,
+  "agc": true,
+  "direct": "Finite moving aperture; exact slant ranges; linear interpolation on 4x range samples.",
+  "frequency": "Stationary-phase range-Doppler transfer; SRC at range midpoint; RCMC; azimuth FFT overlap-save.",
+  "coordinates": "Beam-centre fast-time cell and acquisition line, both 1-based; no DEM, absolute geocoding or fitted image displacement.",
+  "timing": {
+    "bp_seconds": 0.15646508400095627,
+    "rda_seconds": 0.4874318749643862
+  },
+  "metrics": {
+    "complex_coherence": 0.9997650771502068,
+    "amplitude_correlation": 0.9998297035617706,
+    "smoothed_amplitude_correlation": 0.9999853433051917,
+    "relative_complex_error": 0.021782852709293365,
+    "amplitude_nrmse": 0.01591601164533364,
+    "bright_pixels_amplitude_nrmse": 0.013771608989302306,
+    "peak_bp_rda": [
+      [
+        146,
+        126
+      ],
+      [
+        146,
+        126
+      ]
+    ]
+  },
+  "display": {
+    "display_peak_reference": 165285.46556117086,
+    "relative_db_window": [
+      -42,
+      0
+    ],
+    "gaussian_power_sigma_grid_pixels": 0.9,
+    "reference": "BP display amplitude 99.7th percentile"
+  }
+}

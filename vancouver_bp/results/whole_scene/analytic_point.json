@@ -1,0 +1,32 @@
+{
+  "target_cell_one_based": 1420,
+  "target_line_one_based": 850,
+  "expected_peak_row_col": [
+    25,
+    18
+  ],
+  "pga": false,
+  "pulse_model": "Rectangular LFM pulse train, stationary point and moving sensor, exact slant ranges, no noise",
+  "spectral_to_bp_peak": [
+    0.9997366070747375,
+    1.6530063362552028e-07
+  ],
+  "metrics": {
+    "complex_coherence": 0.9997336850184367,
+    "amplitude_correlation": 0.9997781747555387,
+    "smoothed_amplitude_correlation": 0.9999812768840888,
+    "relative_complex_error": 0.02313803881406784,
+    "amplitude_nrmse": 0.02100249805677165,
+    "bright_pixels_amplitude_nrmse": 0.020752428055879964,
+    "peak_bp_rda": [
+      [
+        25,
+        18
+      ],
+      [
+        25,
+        18
+      ]
+    ]
+  }
+}

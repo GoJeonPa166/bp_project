@@ -3,6 +3,7 @@
 *.dat
 *.npy
 *.npz
+/vancouver_bp/data/dat_01.001
 
 # Python caches and generated scratch/output folders
 __pycache__/

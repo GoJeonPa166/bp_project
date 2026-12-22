@@ -1,0 +1,256 @@
+{
+  "raw_shape": [
+    1536,
+    2048
+  ],
+  "shape": [
+    832,
+    603
+  ],
+  "fdc_hz": -7012.898776950954,
+  "ambiguity": -6,
+  "synthetic": false,
+  "input": "vancouver_bp/data/dat_01.001",
+  "x_bounds_m": [
+    996522.8129653567,
+    999315.0749283785
+  ],
+  "local_y_bounds_m": [
+    -2334.373657496539,
+    2334.373657496539
+  ],
+  "grid_spacing_m": [
+    4.638308908673935,
+    5.618227815876253
+  ],
+  "pulses_per_aperture": 705,
+  "stripmap": true,
+  "first_range_bin_zero_based": 1059,
+  "first_line_one_based": 5561,
+  "autofocus": false,
+  "range_compression": "periodic Hamming; 4x range samples",
+  "seconds": {
+    "range": 0.0971554999705404,
+    "pair_including_numba_startup": 4.84457520901924
+  },
+  "rda": {
+    "blocks": [
+      {
+        "first_pulse": 47,
+        "last_pulse": 751,
+        "output_pulse_range": [
+          352,
+          447
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 143,
+        "last_pulse": 847,
+        "output_pulse_range": [
+          448,
+          543
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 239,
+        "last_pulse": 943,
+        "output_pulse_range": [
+          544,
+          639
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 335,
+        "last_pulse": 1039,
+        "output_pulse_range": [
+          640,
+          735
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 431,
+        "last_pulse": 1135,
+        "output_pulse_range": [
+          736,
+          831
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 527,
+        "last_pulse": 1231,
+        "output_pulse_range": [
+          832,
+          927
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 623,
+        "last_pulse": 1327,
+        "output_pulse_range": [
+          928,
+          1023
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 719,
+        "last_pulse": 1423,
+        "output_pulse_range": [
+          1024,
+          1119
+        ],
+        "azimuth_fft": 3993,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7784.199076149168,
+          -6240.085846797655
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      },
+      {
+        "first_pulse": 799,
+        "last_pulse": 1503,
+        "output_pulse_range": [
+          1120,
+          1183
+        ],
+        "azimuth_fft": 3960,
+        "physical_orders": [
+          -1,
+          1
+        ],
+        "physical_frequency_hz": [
+          -7761.706090538476,
+          -6262.587195958642
+        ],
+        "secondary_reference_x_m": 997918.9439468676
+      }
+    ],
+    "aperture": 705,
+    "block": 96
+  },
+  "metrics": {
+    "complex_coherence": 0.9999656352317687,
+    "amplitude_correlation": 0.9999773182201932,
+    "smoothed_amplitude_correlation": 0.9999990394756062,
+    "relative_complex_error": 0.008290596306324005,
+    "amplitude_nrmse": 0.00586373920918461,
+    "bright_pixels_amplitude_nrmse": 0.0019934833415517425,
+    "peak_bp_rda": [
+      [
+        327,
+        402
+      ],
+      [
+        327,
+        402
+      ]
+    ]
+  },
+  "input_sha256": "41977a07771f6e8cbf1affb48b54a321ffdeaac62038474b3efe997f9a76910b",
+  "agc": {
+    "file": "vancouver_bp/data/AGC_attenuation_values.mat",
+    "sha256": "a76696157e8c31e997af2f01602962759aeee07589b0b58c63deda0044faad05",
+    "first_line_one_based": 5561,
+    "attenuation_db_min": 14,
+    "attenuation_db_max": 17,
+    "formula": "1.5 * 10^(attenuation_dB / 20)"
+  },
+  "airport_transect": {
+    "selection": "Manual trace on airport image, applied identically to both algorithms; uncalibrated slant-plane distance",
+    "endpoints_x_y_m": [
+      [
+        997200.0,
+        1632.548
+      ],
+      [
+        998660.0,
+        784.288
+      ]
+    ],
+    "length_m": 1688.5333954648336,
+    "centre_half_width_m": 10,
+    "flank_distances_m": [
+      55,
+      95
+    ],
+    "BP": {
+      "centre_rel_flanks_db": -7.084328180633019
+    },
+    "RDA": {
+      "centre_rel_flanks_db": -7.083031717458363
+    }
+  }
+}

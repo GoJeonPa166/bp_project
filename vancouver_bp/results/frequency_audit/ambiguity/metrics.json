@@ -1,0 +1,73 @@
+{
+  "signal": "Local CDdata1 raw, no AGC correction in any arm; same range compression and grid",
+  "geometry": "Solve Rprime=R and uprime=u+PRF*lambda/(2V) at aperture centre; u=Y/R",
+  "stripmap_pair": {
+    "complex_coherence": 0.9999370717380757,
+    "amplitude_correlation": 0.9999578897362327,
+    "smoothed_amplitude_correlation": 0.9999941355302836,
+    "relative_complex_error": 0.011219372972846031,
+    "amplitude_nrmse": 0.007932786731581886,
+    "bright_pixels_amplitude_nrmse": 0.0032851494532172357,
+    "peak_bp_rda": [
+      [
+        253,
+        572
+      ],
+      [
+        253,
+        572
+      ]
+    ]
+  },
+  "predicted_offsets_m": {
+    "along_track": 5018.455381312508,
+    "closest_range": 141.39103129989235
+  },
+  "source_band_xy_m": [
+    [
+      991900.0,
+      999390.0
+    ],
+    [
+      -2800.0,
+      -2200.0
+    ]
+  ],
+  "gaussian_sigma_m": 25,
+  "point_selection": {
+    "count": 26,
+    "method": "Tracked image regional maxima, 19x19 cells, above 99.2 percentile; 70 m edge guard; predicted +1 PRF counterpart must lie on the common grid"
+  },
+  "arms": {
+    "Fixed 1728": {
+      "predicted_correlation": 0.9860025730464824,
+      "offset_control_correlations": {
+        "range_-300m": 0.7582542038490997,
+        "range_+300m": 0.7522031740283049,
+        "azimuth_-200m": 0.7851287905594649,
+        "azimuth_+200m": 0.8009893339921925
+      },
+      "median_replica_to_primary_db": 0.1452048766709901
+    },
+    "Fixed 705": {
+      "predicted_correlation": 0.9930181346847914,
+      "offset_control_correlations": {
+        "range_-300m": 0.7194708457412217,
+        "range_+300m": 0.7134695961694245,
+        "azimuth_-200m": 0.6813369370177494,
+        "azimuth_+200m": 0.7577683924962885
+      },
+      "median_replica_to_primary_db": 0.512905787984202
+    },
+    "Beam-centred 705": {
+      "predicted_correlation": 0.3173896033804453,
+      "offset_control_correlations": {
+        "range_-300m": 0.2664899354436566,
+        "range_+300m": 0.36526040600231796,
+        "azimuth_-200m": 0.2998696863900537,
+        "azimuth_+200m": 0.3305541474584781
+      },
+      "median_replica_to_primary_db": -12.738591056544116
+    }
+  }
+}

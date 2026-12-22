@@ -1,0 +1,67 @@
+{
+  "raw_shape": [
+    1728,
+    3200
+  ],
+  "shape": [
+    462,
+    439
+  ],
+  "fdc_hz": -7040.118404146279,
+  "ambiguity": -6,
+  "synthetic": false,
+  "input": "/Users/tim/Research/bp_project/CDdata1.mat",
+  "x_bounds_m": [
+    991609.7372467652,
+    999736.0544546599
+  ],
+  "local_y_bounds_m": [
+    -3885.004534678356,
+    3885.004534678356
+  ],
+  "grid_spacing_m": [
+    18.553235634462908,
+    16.85468344762876
+  ],
+  "pulses_per_aperture": 1728,
+  "stripmap": false,
+  "first_range_bin_zero_based": 0,
+  "autofocus": false,
+  "range_compression": "periodic Hamming; 4x range samples",
+  "seconds": {
+    "range": 0.1401490420103073,
+    "bp_including_numba_startup": 1.9298852499923669,
+    "rda": 3.704946457990445
+  },
+  "rda": {
+    "azimuth_fft": 8712,
+    "physical_orders": [
+      -2,
+      2
+    ],
+    "physical_frequency_hz": [
+      -9447.335170347225,
+      -4631.265023591989
+    ],
+    "secondary_reference_x_m": 995672.8958507128
+  },
+  "metrics": {
+    "complex_coherence": 0.9999720139242125,
+    "amplitude_correlation": 0.9999780914738398,
+    "smoothed_amplitude_correlation": 0.9999959660651059,
+    "relative_complex_error": 0.007481795269995928,
+    "amplitude_nrmse": 0.005279260912661948,
+    "bright_pixels_amplitude_nrmse": 0.0023068598822713307,
+    "peak_bp_rda": [
+      [
+        229,
+        286
+      ],
+      [
+        229,
+        286
+      ]
+    ]
+  },
+  "input_sha256": "df5a95324eea4c93a96e7e408c1cb5fa1b5fd51f25654e8398c9374002f988bb"
+}

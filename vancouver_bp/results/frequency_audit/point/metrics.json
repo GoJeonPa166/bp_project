@@ -1,0 +1,70 @@
+{
+  "raw_shape": [
+    1024,
+    3200
+  ],
+  "shape": [
+    51,
+    41
+  ],
+  "fdc_hz": -7040.1184,
+  "ambiguity": -6,
+  "synthetic": true,
+  "input": "independent raw LFM point",
+  "x_bounds_m": [
+    996329.9412375861,
+    996515.473593931
+  ],
+  "local_y_bounds_m": [
+    -255.6293656223647,
+    25.282025171442662
+  ],
+  "grid_spacing_m": [
+    4.638308908557519,
+    5.618227815876139
+  ],
+  "pulses_per_aperture": 1024,
+  "stripmap": false,
+  "first_range_bin_zero_based": 0,
+  "autofocus": false,
+  "range_compression": "periodic Hamming; 4x range samples",
+  "seconds": {
+    "range": 0.10153829195769504,
+    "bp_including_numba_startup": 0.6270007909624837,
+    "rda": 0.7124681660206988
+  },
+  "rda": {
+    "azimuth_fft": 4536,
+    "physical_orders": [
+      -1,
+      1
+    ],
+    "physical_frequency_hz": [
+      -8033.691246704241,
+      -6104.011518172456
+    ],
+    "secondary_reference_x_m": 996422.7074157585
+  },
+  "metrics": {
+    "complex_coherence": 0.9999999983151326,
+    "amplitude_correlation": 0.9999999992023678,
+    "smoothed_amplitude_correlation": 0.9999999998978076,
+    "relative_complex_error": 5.825625339639373e-05,
+    "amplitude_nrmse": 4.023900399332007e-05,
+    "bright_pixels_amplitude_nrmse": 2.5538453818172892e-05,
+    "peak_bp_rda": [
+      [
+        25,
+        20
+      ],
+      [
+        25,
+        20
+      ]
+    ]
+  },
+  "point_expected_index": [
+    25,
+    20
+  ]
+}

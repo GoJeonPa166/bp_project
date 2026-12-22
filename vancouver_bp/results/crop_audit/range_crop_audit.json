@@ -1,0 +1,113 @@
+{
+  "input_sha256": "df5a95324eea4c93a96e7e408c1cb5fa1b5fd51f25654e8398c9374002f988bb",
+  "mat_shape": [
+    1728,
+    3200
+  ],
+  "filter_precision": "complex128 independent audit",
+  "filter": {
+    "reference_samples": 1349,
+    "left_lags": 674,
+    "right_lags": 674,
+    "full_support_inclusive_raw_bins": [
+      674,
+      2525
+    ],
+    "full_support_bin_count": 1852,
+    "full_support_fraction": 0.57875,
+    "linear_fft_length": 4608,
+    "default_vs_direct_max_relative_error": 4.9657062632138444e-15,
+    "circular_vs_linear_relative_l2_at_integer_centres": {
+      "full_reference": 9.185226028514737e-16,
+      "near_partial": 2.2187457954004697,
+      "far_partial": 0.0677381415712008
+    },
+    "doubled_fft_vs_default_linear_relative_l2_at_half_sample_centres": {
+      "full_reference": 5.336478283442426e-05,
+      "near_partial": 0.00024030639789469012,
+      "far_partial": 3.899316795976595e-05
+    },
+    "controlled_recrop": {
+      "kept_original_bins_inclusive": [
+        400,
+        2799
+      ],
+      "relative_l2_vs_full_mat_same_centres": {
+        "full_reference": 8.94332525922914e-16,
+        "near_partial": 0.3615000262967494,
+        "far_partial": 0.4161481799587857
+      }
+    }
+  },
+  "geometry": {
+    "range_sample_spacing_m": 4.638308908623944,
+    "bin0_chirp_centre_slant_range_assumed_m": 988655.5679924,
+    "single_pri_slant_range_period_m": 119251.08514057503,
+    "valid_slant_range_m": [
+      991781.7881968126,
+      1000367.2979866755
+    ],
+    "aperture_length_m": 9702.679438018107,
+    "pulses": 1728,
+    "scene": {
+      "raw_bin_min": 683.7814412322456,
+      "raw_bin_max": 2520.308128836956,
+      "near_full_support_clearance_m": 45.369346006706266,
+      "far_full_support_clearance_m": 21.762347813663688,
+      "pulses_with_complete_reference": 1728,
+      "extent_requested_r_m_u": [
+        991961.7881968126,
+        1000187.2979866755,
+        -0.03019467467377955,
+        -0.026194674673779547
+      ],
+      "stored_scene_shape": [
+        8225,
+        5489
+      ],
+      "conservative_four_point_lookup_margin_m": 19.443193359351717
+    },
+    "targets": {
+      "T1": {
+        "raw_bin_min": 1840.128544363602,
+        "raw_bin_max": 1899.169689847349,
+        "near_full_support_clearance_m": 5408.864415922368,
+        "far_full_support_clearance_m": 2902.7943028679274,
+        "pulses_with_complete_reference": 1728,
+        "center": {
+          "r_m": 997315.7881968124,
+          "u": -0.02822460642987689
+        },
+        "range_migration_m": 273.85107107262587
+      },
+      "T2": {
+        "raw_bin_min": 2326.925175475247,
+        "raw_bin_max": 2387.9323515279457,
+        "near_full_support_clearance_m": 7666.777566695636,
+        "far_full_support_clearance_m": 635.7620949920647,
+        "pulses_with_complete_reference": 1728,
+        "center": {
+          "r_m": 999578.2881968124,
+          "u": -0.029164465327359022
+        },
+        "range_migration_m": 282.9701281752207
+      }
+    }
+  },
+  "fast_time_spectrum": {
+    "sample_rate_hz": 32317000.0,
+    "nyquist_hz": 16158500.0,
+    "nominal_chirp_bandwidth_hz": 30109148.999999996,
+    "nominal_one_sided_guard_hz": 1103925.5000000019,
+    "welch_bin_width_hz": 31559.5703125,
+    "welch_power_fraction_beyond_nominal_chirp": 0.018295915221598007,
+    "outermost_five_percent_of_nyquist_power_fraction": 0.012075146098733627,
+    "convention": "Complex two-sided spectrum, 1024-point periodic Hann, 50% overlap, all pulses; no demeaning."
+  },
+  "interpretation": [
+    "Full-support bins use the entire transmitted reference in the retained crop. Partial-support bins are boundary-corrupted even under linear zero padding.",
+    "The time origin and equivalent geometry are the historical model. Original crop indices, true acquisition delay, unrecorded analogue spectrum and returns from other PRIs cannot be established by this MAT alone.",
+    "The guarded scene bound encloses every physical BP pixel/target path in the requested extent. Internal FFBP interpolation-node halo pixels are not part of this physical-ray bound.",
+    "The native-bin circular control isolates wrap-around. Frequency-domain upsampling interpolates periodically across its padded correlation buffer; the doubled-padding half-sample control measures sensitivity."
+  ]
+}

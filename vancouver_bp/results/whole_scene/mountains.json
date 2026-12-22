@@ -1,0 +1,64 @@
+{
+  "product": "mountains",
+  "input_sha256": "41977a07771f6e8cbf1affb48b54a321ffdeaac62038474b3efe997f9a76910b",
+  "raw_shape": [
+    19432,
+    9288
+  ],
+  "image_shape": [
+    401,
+    363
+  ],
+  "range_cell_one_based": [
+    3600,
+    5048,
+    4
+  ],
+  "acquisition_line_one_based": [
+    10400,
+    12000,
+    4
+  ],
+  "range_spacing_m": 18.553235634495778,
+  "along_spacing_m": 22.47291126350459,
+  "fdc_hz": -7040.1184,
+  "aperture": 705,
+  "range_window": "Hamming",
+  "azimuth_window": "Hamming",
+  "pga": false,
+  "agc": true,
+  "direct": "Finite moving aperture; exact slant ranges; linear interpolation on 4x range samples.",
+  "frequency": "Stationary-phase range-Doppler transfer; SRC at range midpoint; RCMC; azimuth FFT overlap-save.",
+  "coordinates": "Beam-centre fast-time cell and acquisition line, both 1-based; no DEM, absolute geocoding or fitted image displacement.",
+  "timing": {
+    "bp_seconds": 0.23640766594326124,
+    "rda_seconds": 0.4211730839451775
+  },
+  "metrics": {
+    "complex_coherence": 0.9997716746652777,
+    "amplitude_correlation": 0.9997934950012531,
+    "smoothed_amplitude_correlation": 0.9999794304699381,
+    "relative_complex_error": 0.021465718746185303,
+    "amplitude_nrmse": 0.015084228844993249,
+    "bright_pixels_amplitude_nrmse": 0.011426356108847431,
+    "peak_bp_rda": [
+      [
+        167,
+        297
+      ],
+      [
+        167,
+        297
+      ]
+    ]
+  },
+  "display": {
+    "display_peak_reference": 155714.88997667708,
+    "relative_db_window": [
+      -42,
+      0
+    ],
+    "gaussian_power_sigma_grid_pixels": 0.9,
+    "reference": "BP display amplitude 99.7th percentile"
+  }
+}

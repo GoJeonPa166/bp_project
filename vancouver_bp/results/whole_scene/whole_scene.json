@@ -1,0 +1,64 @@
+{
+  "product": "whole_scene",
+  "input_sha256": "41977a07771f6e8cbf1affb48b54a321ffdeaac62038474b3efe997f9a76910b",
+  "raw_shape": [
+    19432,
+    9288
+  ],
+  "image_shape": [
+    1336,
+    652
+  ],
+  "range_cell_one_based": [
+    730,
+    8542,
+    12
+  ],
+  "acquisition_line_one_based": [
+    365,
+    19055,
+    14
+  ],
+  "range_spacing_m": 55.65970690348733,
+  "along_spacing_m": 78.65518942226606,
+  "fdc_hz": -7040.1184,
+  "aperture": 705,
+  "range_window": "Hamming",
+  "azimuth_window": "Hamming",
+  "pga": false,
+  "agc": true,
+  "direct": "Finite moving aperture; exact slant ranges; linear interpolation on 4x range samples.",
+  "frequency": "Stationary-phase range-Doppler transfer; SRC at range midpoint; RCMC; azimuth FFT overlap-save.",
+  "coordinates": "Beam-centre fast-time cell and acquisition line, both 1-based; no DEM, absolute geocoding or fitted image displacement.",
+  "timing": {
+    "bp_seconds": 7.188927250041161,
+    "rda_seconds": 16.26471737207612
+  },
+  "metrics": {
+    "complex_coherence": 0.999762786136249,
+    "amplitude_correlation": 0.9997858841675896,
+    "smoothed_amplitude_correlation": 0.9999698432475654,
+    "relative_complex_error": 0.021872805431485176,
+    "amplitude_nrmse": 0.015519905825504518,
+    "bright_pixels_amplitude_nrmse": 0.01154326360332469,
+    "peak_bp_rda": [
+      [
+        398,
+        324
+      ],
+      [
+        398,
+        324
+      ]
+    ]
+  },
+  "display": {
+    "display_peak_reference": 132260.72501011917,
+    "relative_db_window": [
+      -42,
+      0
+    ],
+    "gaussian_power_sigma_grid_pixels": 0.9,
+    "reference": "BP display amplitude 99.7th percentile"
+  }
+}
